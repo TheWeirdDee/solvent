@@ -1,33 +1,33 @@
 {
   "_note": "SOLVENT Live Public Demo — a stable, real, once-published evidence set. Generated/published by npm run live-demo; the browser fetches and re-verifies this live on every run rather than trusting this file directly. A fresh mint identity is minted on every run — a persisted/stable identity was tried and reverted because kind 8181 is deliberately immutable/non-replaceable, so an old event never disappears and would permanently conflict with a newer one for the same identity/epoch (see this script's module header and DECISIONS.md). Re-run this script (or run `npm run verify:live-demo` to check first) if the reserve attestation goes stale — a network-aware ~1 week budget, see maxAttestationAgeBlocks in src/reserve/evaluate.ts and docs/trust-boundaries.md's \"Effective expiry\" section.",
-  "token": "cashuBo2FtdHNvbHZlbnQtZml4dHVyZS1taW50YXVjc2F0YXSBomFpSACatfGCFTDbYXCBpGFhGgABEXBhc3gfc29sdmVudC1saXZlLWRlbW8tMTc5Nzk3OTA0OTM5NmFjWCED5U_c_aFC7XmQTXIpw7PtW-2rjzbYK8HnyUGUBF88XLhhZKNhZVgg-4jR-zqwRPqSJDzQHJQ0uDI8lGB6qWx7lwbDveF9Z55hc1ggTSeI3SgIBT5edkghlzUES9lq0tH2VdrGd70ajcozyuVhclggeWmBElRPC1U5H8RBxs3w6EGxZgO6x11_jP1iJl7nbwE",
+  "token": "cashuBo2FtdHNvbHZlbnQtZml4dHVyZS1taW50YXVjc2F0YXSBomFpSACl7lMLmJdTYXCBpGFhGgABEXBhc3gfc29sdmVudC1saXZlLWRlbW8tMTc5ODAzMDMzNjM0OWFjWCEDhI0Zuu3KzzyUgdNhI7-yjibuTLakpIiPwdRV-rUB74hhZKNhZVgggCiOvozYVDI4Ce0LIx_rqU8ydfnLY_l3xVZ1yclNublhc1ggZuLuH24aGEefrdQAqWl_QnxoZzPAds2yHMyOQyvUu3ZhclggKBqWP6jxfjhKltvLxNvk4JKnMbEylRcTKhB1FunO324",
   "bundle": {
     "proof": {
-      "id": "009ab5f1821530db",
+      "id": "00a5ee530b989753",
       "amount": 70000,
-      "secret": "solvent-live-demo-1797979049396",
-      "C": "03e54fdcfda142ed79904d7229c3b3ed5bedab8f36d82bc1e7c94194045f3c5cb8",
+      "secret": "solvent-live-demo-1798030336349",
+      "C": "03848d19baedcacf3c9481d36123bfb28e26ee4cb6a4a4888fc1d455fab501ef88",
       "dleq": {
-        "e": "fb88d1fb3ab044fa92243cd01c9434b8323c94607aa96c7b9706c3bde17d679e",
-        "s": "4d2788dd2808053e5e7648219735044bd96ad2d1f655dac677bd1a8dca33cae5",
-        "r": "79698112544f0b55391fc441c6cdf0e841b16603bac75d7f8cfd62265ee76f01"
+        "e": "80288ebe8cd854323809ed0b231feba94f3275f9cb63f977c55675c9c94db9b9",
+        "s": "66e2ee1f6e1a18479fadd400a9697f427c686733c076cdb21ccc8e432bd4bb76",
+        "r": "281a963fa8f17e384a96dbcbc4dbe4e092a731b1329517132a107516e9cedf6e"
       }
     },
     "mint": "solvent-fixture-mint",
-    "keysetId": "009ab5f1821530db",
-    "amountPublicKeyHex": "034066a114821a32aa10349fd72e3f99975409054a57c37812eacdc7a68214756d",
+    "keysetId": "00a5ee530b989753",
+    "amountPublicKeyHex": "02b9216ffc40eb5eb93470284aaa0c77bcfb0d3a3025841796ffc68b68a2dbc997",
     "receipt": {
       "target_epoch": 12,
-      "signature": "d1d8accd5b593056dea03df2d30e1ddd82da115a51a13082873c4b2aa94b5b7301f4ae139791e9a6e38cfa518d46c04675a55d0cae213b75325bce690829feb3"
+      "signature": "ee12fa999c57860b510847c1a0e25bd0a297068c77bf894ee5f538bff13fba31a45e25953dffcdb3da08c7f67b60300d124af7db660e75c5d36449260a687ba2"
     },
     "manifest": {
-      "keyset_id": "009ab5f1821530db",
+      "keyset_id": "00a5ee530b989753",
       "unit": "sat",
       "epoch_index": 12,
-      "timestamp": "2026-12-22T22:37:29Z",
+      "timestamp": "2026-12-23T12:52:16Z",
       "previous_global_digest": "0000000000000000000000000000000000000000000000000000000000000000",
       "issued_mmr_size": 1,
-      "issued_mmr_root_hash": "55deacb76420972046a56f1dfe21b4fa179622153b5a31f760e6b5417247f485",
+      "issued_mmr_root_hash": "ba70bcf67f6a21b65efc4a949a139151ad572cc29345e75b844f1282545ad6e5",
       "issued_mmr_root_sum": 70000,
       "spent_mmr_size": 0,
       "spent_mmr_root_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -36,15 +36,15 @@
       "active": true,
       "deactivation_epoch": 999
     },
-    "manifestSignature": "a29d6f525ae0f3c7e3a5d9957f437c38229a4a750ad7bcefa4f308a8547e07c1ed7035dc75d8fbe00cef7e61032515d8b4343ab57553ad5dba5c27d4de53cd51",
-    "masterPublicKeyHex": "02ff24e7643268394c96c0b3565d3e5c10815c407dd259bf0483b05337b129a127",
+    "manifestSignature": "d2a6d34c25e12008e80a070735de3226d22d3a18da796a0d7926875bfb03ab8371c8637229f7e22319546a1ca3f6156029f8c74f4600a8c2202a4a2b1315ecbd",
+    "masterPublicKeyHex": "033ce0e65880fd5c04edf5d3c144b281c2794338039ff5463671cd3fea6ce5d031",
     "issuedMmrSize": 1,
     "inclusionProof": {
       "leafIndex": 0,
       "siblingPath": [],
       "peaks": [
         {
-          "hash": "55deacb76420972046a56f1dfe21b4fa179622153b5a31f760e6b5417247f485",
+          "hash": "ba70bcf67f6a21b65efc4a949a139151ad572cc29345e75b844f1282545ad6e5",
           "sum": "70000"
         }
       ]
@@ -61,20 +61,20 @@
             "script_pubkey_hex": "5120971b0e8567dac48362471ad328e602a19fb9faee92e871b94e77a3fa03998895"
           }
         ],
-        "timestamp": "2026-12-22T22:37:29Z",
-        "block_height": 3696622
+        "timestamp": "2026-12-23T12:52:16Z",
+        "block_height": 3698275
       },
-      "statementSignature": "4527b148f9df9658b8d88e17a4fbb36c68c581dc3f89816f696c2f44ec68951623d3b5f4a3831c5e61fb54357c9d4ecbbefc4338d92c1804aadeea83d137b068",
-      "bindingSignature": "556fc4c3de89b3038067b71ce651d2a640c5efa9188dcb7461e90a4af56d885c682648d781430dd1d4041eb123e73c12657c342bd0b7491818a37993a937d1f3",
-      "masterPublicKeyHex": "02ff24e7643268394c96c0b3565d3e5c10815c407dd259bf0483b05337b129a127"
+      "statementSignature": "554858e73599389350867f76b5521cf2d25acacda89aacee63a4a0be573ac7c513a88943d326492ec9ea2499250b6887c277acf63841b6779d8cd4e0f9373567",
+      "bindingSignature": "3190f74d11629172bd14481c01f80fb5ef18daa02ae931b9b56b14b48fa76e588f06f5f087ab46b5b17680eba8afd34ceefe98517211c16aa1c23368ac4ba946",
+      "masterPublicKeyHex": "033ce0e65880fd5c04edf5d3c144b281c2794338039ff5463671cd3fea6ce5d031"
     },
     "nostrEvent": {
       "kind": 8181,
-      "created_at": 1797979049,
+      "created_at": 1798030336,
       "tags": [
         [
           "M",
-          "02ff24e7643268394c96c0b3565d3e5c10815c407dd259bf0483b05337b129a127"
+          "033ce0e65880fd5c04edf5d3c144b281c2794338039ff5463671cd3fea6ce5d031"
         ],
         [
           "E",
@@ -82,16 +82,16 @@
         ],
         [
           "K",
-          "009ab5f1821530db"
+          "00a5ee530b989753"
         ]
       ],
-      "content": "{\"schema\":\"solvent/pol/v2\",\"mint\":\"solvent-fixture-mint\",\"mint_identity\":\"02ff24e7643268394c96c0b3565d3e5c10815c407dd259bf0483b05337b129a127\",\"keyset_id\":\"009ab5f1821530db\",\"epoch_index\":12,\"manifest_digest\":\"51e6447951781d28f6afb438c7de271ab6dc8feba8a75cc5b5293a695ea932c6\",\"manifest_signature\":\"a29d6f525ae0f3c7e3a5d9957f437c38229a4a750ad7bcefa4f308a8547e07c1ed7035dc75d8fbe00cef7e61032515d8b4343ab57553ad5dba5c27d4de53cd51\",\"global_digest\":\"a56addb93ac1bdb2c6bf8c08dba620d08715c1db2a45d0ae2c6367dc49cc9399\",\"issued_mmr_root_hash\":\"55deacb76420972046a56f1dfe21b4fa179622153b5a31f760e6b5417247f485\",\"issued_mmr_root_sum\":70000,\"spent_mmr_root_hash\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\"spent_mmr_root_sum\":0,\"outstanding_balance\":70000,\"reserve_digest\":\"17fbdf7022efc5a400d4e4c35b2ed44374caf1818d9b6740c80059a1bd2e736f\",\"reserve_sats\":1000000,\"reserve_network\":\"bitcoin-signet-mutinynet\",\"issued_at\":1797979049,\"valid_until\":1800571049,\"proof_uri\":\"https://github.com/TheWeirdDee/solvent — SOLVENT Live Public Demo\"}",
-      "pubkey": "4991b7c942b802f2b76cbe503ddddd7dadac19679f2e408daed3e6cbd95e694b",
-      "id": "b339150f5bb85574ccdb045f0731f390f6a3e9aefffaf481cb6cdb46014483bc",
-      "sig": "94e64d0b8a17b9fe978986628ce5f360b2feac6ae251d4a8d2564c10b21781d148aa2e5362c701d2d721badc4c33d91ac35752da3f8986d4a418c329f2c6bfa4"
+      "content": "{\"schema\":\"solvent/pol/v2\",\"mint\":\"solvent-fixture-mint\",\"mint_identity\":\"033ce0e65880fd5c04edf5d3c144b281c2794338039ff5463671cd3fea6ce5d031\",\"keyset_id\":\"00a5ee530b989753\",\"epoch_index\":12,\"manifest_digest\":\"bce87950ec13c5353d574e505e9f5f1b097af53d3eccf3659496470d8967340f\",\"manifest_signature\":\"d2a6d34c25e12008e80a070735de3226d22d3a18da796a0d7926875bfb03ab8371c8637229f7e22319546a1ca3f6156029f8c74f4600a8c2202a4a2b1315ecbd\",\"global_digest\":\"744809693f75b403f53cbc49d96328fee4ef481a7d1d1c511eb5b9c2ba3243dd\",\"issued_mmr_root_hash\":\"ba70bcf67f6a21b65efc4a949a139151ad572cc29345e75b844f1282545ad6e5\",\"issued_mmr_root_sum\":70000,\"spent_mmr_root_hash\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\"spent_mmr_root_sum\":0,\"outstanding_balance\":70000,\"reserve_digest\":\"a7d472553bbaa7b82b80e1cf3816155ad9485bbed0995eb12890638d5eed6007\",\"reserve_sats\":1000000,\"reserve_network\":\"bitcoin-signet-mutinynet\",\"issued_at\":1798030336,\"valid_until\":1800622336,\"proof_uri\":\"https://github.com/TheWeirdDee/solvent — SOLVENT Live Public Demo\"}",
+      "pubkey": "c9450f0d774a6d29788fc95c811e4884a29648ad2c289f59d5d18d93ca289751",
+      "id": "d4274a19b17848e5ef5e23dc38760fbd2d87ad210b1c9da52e08404ac92b4352",
+      "sig": "845177662a915dde7732abc9b33abc4b916afe79b2aaac8039c9f2b95123988b1652bcd432c7b2196ad0f8bad70cd62609d0e8a4c129b36cce7b8248812efe47"
     }
   },
-  "publishedAt": "2026-12-22T22:37:29.000Z",
+  "publishedAt": "2026-12-23T12:52:16.000Z",
   "publishResults": [
     {
       "relay": "wss://nos.lol",
